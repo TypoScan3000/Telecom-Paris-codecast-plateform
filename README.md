@@ -1,6 +1,6 @@
 # Codecast-plateform
 
-A plafetorm used to store and replay codecasts
+A platform used to store and replay codecasts
 
 This is the current stack:
     - Frontend: Svelte
@@ -10,6 +10,6 @@ This is the current stack:
 
 All of this inside Docker
 
-This plateform is powered by Svelte, Directus, Docker, MariaDB
+This platform is powered by Svelte, Directus, Docker, MariaDB
 
 To launch the docker-compose, launch ```docker-compose up```

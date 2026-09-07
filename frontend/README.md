@@ -107,4 +107,4 @@ surge public my-project.surge.sh
 
 docker run -it --name dev-svelte --network dev-network -p 5000:5000 dev-frontend-svelte
 
-This project use page.js and Axios
+This project uses page.js and Axios

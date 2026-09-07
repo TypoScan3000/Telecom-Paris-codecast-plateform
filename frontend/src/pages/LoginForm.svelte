@@ -130,7 +130,7 @@
       {#if isLoading}Logging in...{:else}Log in 🔒{/if}
     </button>
 
-    <p>Don't have a account ? </p>
+    <p>Don't have an account ? </p>
     <a href="/register"> Register here</a>
 
     {#if Object.keys(errors).length > 0}

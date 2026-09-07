@@ -145,7 +145,7 @@
         {#if isLoading}Creating account...{:else}Create my account 🔒{/if}
       </button>
   
-      <p>You already have a account ?</p>
+      <p>You already have an account ?</p>
       <a href="/login">Login here</a>
   
       {#if Object.keys(errors).length > 0}

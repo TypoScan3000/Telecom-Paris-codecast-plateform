@@ -26,7 +26,7 @@
     {#if records == undefined}
         <p>The server was unable to process the request, please try again later</p>
     {:else if records.error}
-        <p>A error occured: {records.error.message}</p>
+        <p>An error occurred: {records.error.message}</p>
     {:else}
         {#each records as record}
             <ul>

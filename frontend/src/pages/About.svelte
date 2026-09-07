@@ -10,5 +10,5 @@
 
 <div id="content">
     This app is completely open source, and on github.
-    It has been developped working with Svelte and directus.
+    It has been developed working with Svelte and directus.
 </div>
